@@ -402,7 +402,7 @@ section {
   color: var(--color-on-accent);
 }
 
-/* Carrusel: scroll horizontal que digamos que "encaja" en cada tarjeta */
+/* Carrusel: scroll horizontal que encaja en cada tarjeta */
 .carousel {
   display: flex;
   gap: 20px;
@@ -523,6 +523,7 @@ section {
 
 /*  Escritorio */
 @media (min-width: 1024px) {
+  .menu-toggle,
   .menu-icon {
     display: none;
   }
@@ -535,7 +536,7 @@ section {
   }
 
   .nav__list {
-    display: flex;
+    flex-direction: row;
     gap: 28px;
   }
 
@@ -548,6 +549,7 @@ section {
   }
 
   .footer__content {
+    flex-direction: row;
     justify-content: space-between;
   }
 }
