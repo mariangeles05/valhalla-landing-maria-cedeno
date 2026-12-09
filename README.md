@@ -54,12 +54,12 @@ El menú del celular funciona con un checkbox oculto y un `label` que hace de bo
 - Cada rama se integró con un Pull Request.
 
 ## Plus realizados
-
-No se realizaron plus. No se hizo el Plus A (sección de precios con framework) ni el Plus B (PROMPTS.md), por lo que no se eligió ningún framework.
+- **Plus A: sección de precios con Tailwind CSS v3.4.17 por CDN.** Elegí Tailwind y no Bootstrap porque, con `preflight: false`, Tailwind solo afecta los elementos que usan sus clases, así que el resto de la página se ve igual que antes de agregarlo. Bootstrap aplica su reset (Reboot) a toda la página aunque solo se use en una sección, y habría tenido que corregir esas diferencias en mi CSS. Configuré los colores, la fuente y los radios del sistema de diseño en `tailwind.config` con `theme.extend`.
+- **Plus B: prompts documentados en PROMPTS.md.**
 
 ## Uso de IA
 
-Sí. Usé IA (Claude) como guía durante el simulacro: para entender cada paso, para explicar conceptos (etiquetas semánticas, `:checked`, `scroll-snap`, `alt` en imágenes decorativas) y para revisar errores en mi código. No hice el archivo PROMPTS.md, así que el uso de IA queda declarado en esta sección.
+Sí. Usé IA (Claude) como guía durante el simulacro: para entender cada paso, para explicar conceptos (etiquetas semánticas, `:checked`, `scroll-snap`, `alt` en imágenes decorativas) y para revisar errores en mi código. **Plus B:** prompts documentados en PROMPTS.md.
 
 ## Retos encontrados y cómo los resolví
 

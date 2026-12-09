@@ -1,45 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valhalla | Auditoría de software</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Valhalla audita la calidad y la seguridad del software de pymes latinoamericanas.">
+  <title>Valhalla | Auditoría de software</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: { surface: '#1C2333', accent: '#D6F98A', muted: '#8A93A6', onaccent: '#0D121C' },
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          borderRadius: { pill: '999px', card: '24px' }
+        }
+      }
+    }
+  </script>
 </head>
-<body>
-    <header class=" header" id ="home">
-        <div class="wrapper header__content">
-            <a href="#home" class="logo">Valhalla</a>
+<body id="home">
+  <header class="header">
+    <div class="wrapper header__content">
+      <a href="#home" class="logo">Valhalla</a>
 
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="menu-icon">
-            <span class="menu-icon__bar"></span>
-            <span class="menu-icon__bar"></span>
-            <span class="menu-icon__bar"></span>
-            <span class="visually-hidden">Abrir menú</span>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">
+        <span class="menu-icon__bar"></span>
+        <span class="menu-icon__bar"></span>
+        <span class="menu-icon__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </label>
 
-            </label>            
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Inicio</a></li>
+          <li><a href="#about" class="nav__link">Nosotros</a></li>
+          <li><a href="#services" class="nav__link">Servicios</a></li>
+          <li><a href="#faq" class="nav__link">Preguntas</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonios</a></li>
+          <li><a href="#pricing" class="nav__link">Precios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-
-            <nav class="nav" aria-label="Menú principal">
-                <ul class="nav_list">
-                    <li><a href="#home" class="nav__link">Inicio</a></li>
-                    <li><a href="#about" class="nav__link">Nosotros</a></li>
-                    <li><a href="#services" class="nav__link">Servicios</a></li>
-                    <li><a href="#faq" class="nav__link">Preguntas</a></li>
-                    <li><a href="#testimonials" class="nav__link">Testimonios</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-
+  <main>
     <section class="hero">
       <div class="wrapper">
         <h1 class="hero__title">
@@ -55,20 +68,19 @@
       </div>
     </section>
 
-        <section class="about" id="about">
+    <section class="about" id="about">
       <div class="wrapper about__content">
         <div>
           <span class="tag">Nosotros</span>
           <h2 class="section-title">El mejor lugar para auditar tu software</h2>
           <p class="section-text">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
-          <a href="#services" class="btn about__btn">Conoce más → </a>
+          <a href="#services" class="btn about__btn">Conoce más →</a>
         </div>
         <img src="assets/img/about.jpg" alt="Persona programando frente a su computador con un fondo rosado" class="about__img">
       </div>
     </section>
 
-
-        <section class="services" id="services">
+    <section class="services" id="services">
       <div class="wrapper services__content">
         <div>
           <span class="tag">Cómo funciona</span>
@@ -102,7 +114,7 @@
       </div>
     </section>
 
-        <section class="faq" id="faq">
+    <section class="faq" id="faq">
       <div class="wrapper faq__content">
         <div>
           <h2 class="visually-hidden">Preguntas frecuentes</h2>
@@ -183,8 +195,46 @@
       </div>
     </section>
 
-    </main>
- 
+    <section id="pricing" class="py-16 md:py-24">
+      <div class="mx-auto max-w-[1160px] px-5">
+        <span class="inline-block rounded-pill bg-accent px-3 py-1 text-xs font-semibold text-onaccent">Precios</span>
+        <h2 class="mb-10 mt-4 text-[1.75rem] font-semibold leading-tight text-white md:text-[2.25rem]">Elige tu plan</h2>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="flex flex-col rounded-card bg-surface p-6 sm:p-8 lg:p-10">
+            <h3 class="text-xl font-semibold text-white">Básico</h3>
+            <p class="mt-4 text-muted"><span class="block text-4xl font-bold text-white">40 USD</span>por repositorio al mes</p>
+            <ul class="my-8 space-y-3 text-muted">
+              <li>✓ Una auditoría al mes</li>
+              <li>✓ Reporte con prioridades</li>
+              <li>✓ Soporte por correo</li>
+            </ul>
+            <a href="#faq" class="mt-auto block rounded-pill border-2 border-solid border-accent py-3 text-center font-semibold text-accent hover:bg-accent hover:text-onaccent focus-visible:outline-accent">Elegir Básico</a>
+          </article>
+          <article class="flex flex-col rounded-card bg-accent p-6 text-onaccent sm:p-8 lg:p-10">
+            <span class="mb-4 self-start rounded-pill bg-onaccent px-3 py-1 text-xs font-semibold text-accent">Recomendado</span>
+            <h3 class="text-xl font-semibold">Pro</h3>
+            <p class="mt-4"><span class="block text-4xl font-bold">70 USD</span>por repositorio al mes</p>
+            <ul class="my-8 space-y-3">
+              <li>✓ Auditoría en cada versión</li>
+              <li>✓ Análisis de vulnerabilidades</li>
+              <li>✓ Auditor asignado</li>
+            </ul>
+            <a href="#faq" class="mt-auto block rounded-pill border-2 border-solid border-onaccent bg-onaccent py-3 text-center font-semibold text-accent hover:bg-transparent hover:text-onaccent focus-visible:outline-onaccent">Elegir Pro</a>
+          </article>
+          <article class="flex flex-col rounded-card bg-surface p-6 sm:p-8 lg:p-10">
+            <h3 class="text-xl font-semibold text-white">Empresa</h3>
+            <p class="mt-4 text-muted"><span class="block text-4xl font-bold text-white">110 USD</span>por repositorio al mes</p>
+            <ul class="my-8 space-y-3 text-muted">
+              <li>✓ Auditoría continua</li>
+              <li>✓ Reportes para gerencia</li>
+              <li>✓ Capacitación al equipo</li>
+            </ul>
+            <a href="#faq" class="mt-auto block rounded-pill border-2 border-solid border-accent py-3 text-center font-semibold text-accent hover:bg-accent hover:text-onaccent focus-visible:outline-accent">Elegir Empresa</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="wrapper footer__content">
@@ -199,7 +249,5 @@
       <a href="#home" class="footer__top">Volver arriba ↑</a>
     </div>
   </footer>
-
-
 </body>
 </html>
