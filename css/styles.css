@@ -488,3 +488,66 @@ section {
 .footer__top:hover {
   color: var(--color-accent);
 }
+
+/* Tablet */
+@media (min-width: 768px) {
+  section {
+    padding: 96px 0;
+  }
+
+  .section-title {
+    font-size: 2.25rem;
+  }
+
+  .hero__title {
+    font-size: 3.25rem;
+  }
+
+  .form {
+    flex-direction: row;
+  }
+
+  .form__input {
+    flex: 1;
+  }
+
+  .about__content,
+  .services__content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .testimonial {
+    flex-basis: 380px;
+  }
+}
+
+/*  Escritorio */
+@media (min-width: 1024px) {
+  .menu-icon {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    position: static;
+    width: auto;
+    padding: 0;
+  }
+
+  .nav__list {
+    display: flex;
+    gap: 28px;
+  }
+
+  .hero__title {
+    font-size: 4rem;
+  }
+
+  .faq__content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer__content {
+    justify-content: space-between;
+  }
+}
